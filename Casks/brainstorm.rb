@@ -1,8 +1,8 @@
 cask "brainstorm" do
-  version "1.0.30"
-  sha256 "0cf2db9d855b5c3c8ba811020edf31b780587f67e0af0d889d1ff40fed30f68e"
+  version "1.0.31"
+  sha256 "908b7fd1b2ce63a711101f7f2594def8204555b83e758790dc10a0887b159793"
 
-  url "https://github.com/eugenepyvovarov/brainstorm/releases/download/v1.0.30/Brainstorm-1.0.30.dmg",
+  url "https://github.com/eugenepyvovarov/brainstorm/releases/download/v1.0.31/Brainstorm-1.0.31.dmg",
       verified: "github.com/eugenepyvovarov/"
   name "Brainstorm"
   desc "Native macOS mind-map editor with a JSON-first CLI"
